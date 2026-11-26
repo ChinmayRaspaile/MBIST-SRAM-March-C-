@@ -1,0 +1,41 @@
+VCD info: dumpfile waves/mbist_coverage.vcd opened for output.
+
+========================================
+       MBIST FAULT COVERAGE TEST
+========================================
+SRAM Size       : 256 x 8
+Algorithm       : March C-
+Fault Tests     : 8
+Memory Operations: 2560
+
+----------------------------------------
+TEST   ADDRESS   BIT   FAULT   RESULT
+----------------------------------------
+1      10       0     SA0     DETECTED
+2      20       1     SA1     DETECTED
+3      30       2     SA0     DETECTED
+4      40       3     SA1     DETECTED
+5      50       4     SA0     DETECTED
+6      60       5     SA1     DETECTED
+7      70       6     SA0     DETECTED
+8      80       7     SA1     DETECTED
+----------------------------------------
+Injected Faults : 8
+Detected Faults : 8
+Fault Coverage  : 100%
+
+========================================
+         TEST TIME ANALYSIS
+========================================
+Measured Cycles : 2817
+Simulation Time : 28170000 ns
+At 100 MHz      : 28.17 us
+At 50 MHz       : 56.34 us
+At 25 MHz       : 112.68 us
+
+========================================
+       FAULT COVERAGE TEST PASS
+========================================
+
+SIMULATION FINISHED
+tb/tb_mbist_coverage.v:210: $finish called at 28236000 (1ps)

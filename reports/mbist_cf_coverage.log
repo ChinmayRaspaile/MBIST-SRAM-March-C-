@@ -1,0 +1,31 @@
+VCD info: dumpfile waves/mbist_cf_coverage.vcd opened for output.
+
+========================================
+  AUTOMATED COUPLING FAULT COVERAGE
+========================================
+Memory       : 256 x 8
+Algorithm    : March C-
+Faults       : 8
+
+----------------------------------------
+TEST  AGGR  VICTIM  BIT  RESULT
+----------------------------------------
+1     10    20      0    DETECTED
+2     30    40      1    DETECTED
+3     50    60      2    DETECTED
+4     70    80      3    DETECTED
+5     90    100      4    DETECTED
+6     110    120      5    DETECTED
+7     130    140      6    DETECTED
+8     150    160      7    DETECTED
+----------------------------------------
+Injected Faults  : 8
+Detected Faults  : 8
+Undetected Faults: 0
+Fault Coverage   : 100%
+
+========================================
+ COUPLING COVERAGE TEST PASS
+========================================
+
+tb/tb_mbist_cf_coverage.v:161: $finish called at 28236000 (1ps)

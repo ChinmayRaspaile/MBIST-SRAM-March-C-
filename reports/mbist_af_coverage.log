@@ -1,0 +1,31 @@
+VCD info: dumpfile waves/mbist_af_coverage.vcd opened for output.
+
+========================================
+ AUTOMATED ADDRESS DECODER COVERAGE
+========================================
+Memory       : 256 x 8
+Algorithm    : March C-
+Faults       : 8
+
+----------------------------------------
+TEST  FAULT_ADDR  ALIAS_ADDR  RESULT
+----------------------------------------
+1     10          20          DETECTED
+2     30          40          DETECTED
+3     50          60          DETECTED
+4     70          80          DETECTED
+5     90          100          DETECTED
+6     110          120          DETECTED
+7     130          140          DETECTED
+8     150          160          DETECTED
+----------------------------------------
+Injected Faults  : 8
+Detected Faults  : 8
+Undetected Faults: 0
+Fault Coverage   : 100%
+
+========================================
+ ADDRESS COVERAGE TEST PASS
+========================================
+
+tb/tb_mbist_af_coverage.v:152: $finish called at 28236000 (1ps)

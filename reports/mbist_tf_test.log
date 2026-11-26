@@ -1,0 +1,26 @@
+VCD info: dumpfile waves/mbist_tf_test.vcd opened for output.
+
+========================================
+     MBIST TRANSITION FAULT TEST
+========================================
+Memory       : 256 x 8
+Algorithm    : March C-
+Fault Address: 10
+Fault Bit    : 0
+
+----------------------------------------
+FAULT TYPE       RESULT    ERRORS
+----------------------------------------
+0-to-1           DETECTED  2
+1-to-0           DETECTED  2
+----------------------------------------
+Transition Faults : 2
+Detected Faults    : 2
+Fault Coverage     : 100%
+
+========================================
+    TRANSITION FAULT TEST PASS
+========================================
+
+SIMULATION FINISHED
+tb/tb_mbist_tf.v:168: $finish called at 28236000 (1ps)

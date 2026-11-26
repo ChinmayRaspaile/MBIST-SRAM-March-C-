@@ -1,0 +1,23 @@
+VCD info: dumpfile waves/mbist_af_test.vcd opened for output.
+
+========================================
+    ADDRESS DECODER FAULT TEST
+========================================
+Memory          : 256 x 8
+Algorithm       : March C-
+Fault Model     : Address aliasing
+Faulty Address  : 10
+Alias Address   : 20
+
+----------------------------------------
+MBIST RESULT    : FAIL
+ERROR COUNT     : 4
+FIRST FAIL ADDR : 20
+----------------------------------------
+DECODER FAULT   : DETECTED
+
+========================================
+ ADDRESS FAULT TEST PASS
+========================================
+
+tb/tb_mbist_af.v:108: $finish called at 28236000 (1ps)

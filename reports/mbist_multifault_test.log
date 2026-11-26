@@ -1,0 +1,24 @@
+VCD info: dumpfile waves/mbist_fault_test.vcd opened for output.
+
+====================================
+       MBIST MULTI-FAULT TEST
+====================================
+Memory       : 256 x 8 SRAM
+Algorithm    : March C-
+Fault 1      : SA0 at address 10, bit 0
+Fault 2      : SA1 at address 20, bit 3
+
+MBIST COMPLETED
+MBIST RESULT : FAIL
+ERROR COUNT  : 5
+FIRST FAIL ADDRESS: 20
+
+====================================
+       MULTI-FAULT TEST PASS
+====================================
+Both injected faults were detected.
+All expected mismatch events counted.
+First detected fault address verified.
+
+SIMULATION FINISHED
+tb/tb_mbist.v:116: $finish called at 28236000 (1ps)

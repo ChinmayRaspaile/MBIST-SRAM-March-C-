@@ -1,0 +1,42 @@
+MBIST SRAM PROJECT - SIMULATION RESULTS
+========================================
+
+SRAM CONFIGURATION
+------------------
+Memory Size       : 256 x 8
+Total Capacity    : 2048 bits
+Algorithm         : March C-
+Memory Operations : 2560
+
+FAULT INJECTION
+---------------
+Fault Model       : Stuck-at-0 and Stuck-at-1
+Injected Faults   : 8
+Detected Faults   : 8
+Undetected Faults : 0
+Fault Coverage    : 100%
+
+TEST TIME ANALYSIS
+------------------
+Measured Cycles   : 2817
+Clock Frequency   : 100 MHz
+Test Duration     : 28.17 us
+
+Equivalent Timing
+-----------------
+At 100 MHz        : 28.17 us
+At 50 MHz         : 56.34 us
+At 25 MHz         : 112.68 us
+
+VERIFICATION STATUS
+-------------------
+Fault-free MBIST Test       : PASS
+Single Fault Detection     : PASS
+Multi-Fault Detection      : PASS
+Automated Coverage Test    : PASS
+
+NOTE
+----
+100% coverage applies to the eight selected stuck-at
+fault instances tested. It is not exhaustive coverage
+of all possible SRAM fault models.

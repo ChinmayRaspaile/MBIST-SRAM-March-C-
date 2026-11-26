@@ -1,0 +1,40 @@
+VCD info: dumpfile waves/mbist_tf_coverage.vcd opened for output.
+
+========================================
+   AUTOMATED TRANSITION FAULT COVERAGE
+========================================
+Memory Size       : 256 x 8
+Algorithm         : March C-
+Transition Faults : 16
+
+----------------------------------------
+TEST  ADDRESS  BIT  FAULT   RESULT
+----------------------------------------
+1     10       0    0-to-1   DETECTED
+2     10       0    1-to-0   DETECTED
+3     20       1    0-to-1   DETECTED
+4     20       1    1-to-0   DETECTED
+5     30       2    0-to-1   DETECTED
+6     30       2    1-to-0   DETECTED
+7     40       3    0-to-1   DETECTED
+8     40       3    1-to-0   DETECTED
+9     50       4    0-to-1   DETECTED
+10     50       4    1-to-0   DETECTED
+11     60       5    0-to-1   DETECTED
+12     60       5    1-to-0   DETECTED
+13     70       6    0-to-1   DETECTED
+14     70       6    1-to-0   DETECTED
+15     80       7    0-to-1   DETECTED
+16     80       7    1-to-0   DETECTED
+----------------------------------------
+Injected Faults : 16
+Detected Faults : 16
+Undetected Faults: 0
+Fault Coverage  : 100%
+
+========================================
+ TRANSITION FAULT COVERAGE TEST PASS
+========================================
+
+SIMULATION FINISHED
+tb/tb_mbist_tf_coverage.v:172: $finish called at 28236000 (1ps)

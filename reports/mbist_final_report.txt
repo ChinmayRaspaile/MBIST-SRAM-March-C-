@@ -1,0 +1,112 @@
+========================================================
+       DESIGN AND VERIFICATION OF AN MBIST
+              CONTROLLER FOR SRAM
+                 USING MARCH C-
+========================================================
+
+1. DESIGN CONFIGURATION
+-----------------------
+Memory Type          : Behavioral SRAM
+Memory Organization  : 256 x 8
+Total Capacity       : 2048 bits
+Test Algorithm       : March C-
+Clock Frequency      : 100 MHz
+Memory Operations    : 2560
+
+2. FAULT MODEL VERIFICATION
+---------------------------
+
+A. STUCK-AT FAULTS
+Injected Faults      : 8
+Detected Faults      : 8
+Undetected Faults    : 0
+Fault Coverage       : 100%
+Status               : PASS
+
+B. TRANSITION FAULTS
+Injected Faults      : 16
+Detected Faults      : 16
+Undetected Faults    : 0
+Fault Coverage       : 100%
+Status               : PASS
+
+C. COUPLING FAULTS
+Injected Faults      : 8
+Detected Faults      : 8
+Undetected Faults    : 0
+Fault Coverage       : 100%
+Status               : PASS
+
+D. ADDRESS DECODER FAULTS
+Injected Faults      : 8
+Detected Faults      : 8
+Undetected Faults    : 0
+Fault Coverage       : 100%
+Status               : PASS
+
+3. CONSOLIDATED FAULT COVERAGE
+------------------------------
+Total Injected Faults   : 40
+Total Detected Faults   : 40
+Total Undetected Faults : 0
+Selected Fault Coverage : 100%
+
+Note: Coverage applies to the selected injected
+fault instances and is not exhaustive SRAM fault
+coverage.
+
+4. TEST TIME ANALYSIS
+---------------------
+Measured Controller Cycles : 2817
+Clock Frequency            : 100 MHz
+Test Duration              : 28.17 us
+
+Equivalent Timing:
+At 100 MHz                 : 28.17 us
+At 50 MHz                  : 56.34 us
+At 25 MHz                  : 112.68 us
+
+5. REGRESSION RESULTS
+---------------------
+Total Test Cases  : 8
+Passed            : 8
+Failed            : 0
+
+Overall Regression: PASS
+
+6. PROJECT FEATURES
+-------------------
+- March C- MBIST Controller
+- Behavioral SRAM Model
+- Stuck-at Fault Injection
+- Transition Fault Injection
+- Write-Induced Coupling Fault Injection
+- Address Decoder Aliasing Fault Injection
+- Multi-Fault Detection Testing
+- Automated Fault Coverage Calculation
+- Test Cycle Measurement
+- Automated Regression Script
+- VCD Waveform Generation and Analysis
+
+7. TOOLS USED
+-------------
+- Verilog
+- Icarus Verilog
+- VVP
+- GTKWave
+- Bash
+- Ubuntu WSL
+
+8. LIMITATIONS
+--------------
+- Behavioral SRAM model used for verification.
+- Fault coverage applies only to the selected
+  injected fault instances.
+- Physical SRAM macro characterization has not
+  been performed.
+- Industrial ATPG and silicon-level fault
+  coverage are outside the scope of this project.
+
+========================================================
+                  END OF REPORT
+========================================================

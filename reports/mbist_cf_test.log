@@ -1,0 +1,24 @@
+VCD info: dumpfile waves/mbist_cf_test.vcd opened for output.
+
+========================================
+       MBIST COUPLING FAULT TEST
+========================================
+Memory       : 256 x 8
+Algorithm    : March C-
+Fault Model  : Write-induced coupling
+Aggressor    : Address 10
+Victim       : Address 20
+Victim Bit   : 0
+
+----------------------------------------
+MBIST RESULT  : FAIL
+ERROR COUNT   : 2
+FIRST FAIL ADDR: 20
+----------------------------------------
+COUPLING FAULT : DETECTED
+
+========================================
+ COUPLING FAULT TEST PASS
+========================================
+
+tb/tb_mbist_cf.v:113: $finish called at 28236000 (1ps)
